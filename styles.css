@@ -1,0 +1,422 @@
+/*
+  Global styles for the Zhara Cano portfolio site.
+  A minimal palette of deep purples and warm creams creates contrast
+  while letting the work take centre stage. Variables defined here
+  allow for easy colour tuning across the site.
+*/
+
+:root {
+  --color-bg: #120639; /* deep purple background */
+  --color-bg-light: #1b0a4b; /* slightly lighter purple for sections */
+  --color-primary: #d5c4e0; /* light lavender for highlights */
+  --color-secondary: #f0e8d6; /* soft cream accent */
+  --color-text: #ffffff; /* white text */
+  --color-muted: rgba(255, 255, 255, 0.7); /* muted text */
+  --color-card-bg: rgba(27, 10, 75, 0.8); /* semi‑transparent card backgrounds */
+  --container-width: 1200px;
+  --transition-speed: 0.3s;
+  --border-radius: 8px;
+}
+
+/* Universal box sizing and font defaults */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  line-height: 1.6;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  color: var(--color-primary);
+  text-decoration: none;
+  transition: color var(--transition-speed);
+}
+
+a:hover {
+  color: var(--color-secondary);
+}
+
+.container {
+  width: 90%;
+  max-width: var(--container-width);
+  margin: 0 auto;
+}
+
+/* Header & Navigation */
+.site-header {
+  width: 100%;
+  background-color: var(--color-bg);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 0;
+}
+
+.logo img {
+  height: 48px;
+  width: auto;
+}
+
+.site-nav {
+  position: relative;
+}
+
+.nav-list {
+  list-style: none;
+  display: flex;
+  gap: 2rem;
+}
+
+.nav-list a {
+  color: var(--color-text);
+  font-weight: 500;
+  letter-spacing: 1px;
+  padding-bottom: 2px;
+  position: relative;
+}
+
+.nav-list a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 0;
+  height: 2px;
+  background-color: var(--color-primary);
+  transition: width var(--transition-speed);
+}
+
+.nav-list a:hover::after,
+.nav-list a:focus::after {
+  width: 100%;
+}
+
+/* Mobile navigation toggle */
+.nav-toggle {
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 40px;
+  height: 32px;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  gap: 6px;
+}
+
+.nav-toggle span {
+  width: 100%;
+  height: 2px;
+  background-color: var(--color-text);
+  transition: transform var(--transition-speed);
+}
+
+/* Hero section */
+.hero {
+  position: relative;
+  min-height: 90vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  overflow: hidden;
+}
+
+.hero-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url('../images/hero_bg.png');
+  background-size: cover;
+  background-position: center;
+  opacity: 0.4;
+  pointer-events: none;
+}
+
+.hero-content {
+  position: relative;
+  max-width: 700px;
+  padding: 3rem;
+}
+
+.hero h1 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  font-weight: 600;
+}
+
+.hero p {
+  font-size: 1.125rem;
+  margin-bottom: 2rem;
+  color: var(--color-muted);
+}
+
+.btn-cta,
+.btn-secondary {
+  display: inline-block;
+  padding: 0.8rem 1.6rem;
+  border-radius: var(--border-radius);
+  font-weight: 600;
+  letter-spacing: 1px;
+  transition: background-color var(--transition-speed), color var(--transition-speed);
+}
+
+.btn-cta {
+  background-color: var(--color-primary);
+  color: var(--color-bg);
+}
+
+.btn-cta:hover,
+.btn-cta:focus {
+  background-color: var(--color-secondary);
+  color: var(--color-bg);
+}
+
+.btn-secondary {
+  background-color: transparent;
+  border: 2px solid var(--color-primary);
+  color: var(--color-primary);
+}
+
+.btn-secondary:hover,
+.btn-secondary:focus {
+  background-color: var(--color-primary);
+  color: var(--color-bg);
+}
+
+/* Portfolio section */
+.portfolio {
+  background-color: var(--color-bg-light);
+  padding: 4rem 0;
+}
+
+.portfolio h2 {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 2.5rem;
+}
+
+.portfolio-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+}
+
+.portfolio-item {
+  background-color: var(--color-card-bg);
+  padding: 2rem;
+  border-radius: var(--border-radius);
+  text-align: center;
+  transition: transform var(--transition-speed), box-shadow var(--transition-speed);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 1rem;
+}
+
+.portfolio-item:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+}
+
+.icon-wrapper {
+  width: 64px;
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--color-bg);
+  border-radius: 50%;
+  margin-bottom: 0.5rem;
+}
+
+.icon {
+  width: 32px;
+  height: 32px;
+  fill: var(--color-primary);
+}
+
+.portfolio-item h3 {
+  font-size: 1.25rem;
+  margin-top: 0;
+}
+
+.portfolio-item p {
+  font-size: 0.95rem;
+  color: var(--color-muted);
+}
+
+/* Link inside portfolio items */
+.portfolio-item .portfolio-link {
+  margin-top: auto;
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  border: 1px solid var(--color-primary);
+  border-radius: var(--border-radius);
+  color: var(--color-primary);
+  font-size: 0.875rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  transition: background-color var(--transition-speed), color var(--transition-speed);
+}
+
+.portfolio-item .portfolio-link:hover,
+.portfolio-item .portfolio-link:focus {
+  background-color: var(--color-primary);
+  color: var(--color-bg);
+}
+
+/* About section */
+.about {
+  padding: 4rem 0;
+  background-color: var(--color-bg);
+}
+
+.about-inner {
+  display: flex;
+  align-items: center;
+  gap: 3rem;
+  flex-wrap: wrap;
+}
+
+.about-text {
+  flex: 1 1 400px;
+}
+
+.about-text h2 {
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+}
+
+.about-text p {
+  margin-bottom: 1rem;
+  color: var(--color-muted);
+  max-width: 600px;
+}
+
+.about-image {
+  flex: 1 1 300px;
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--border-radius);
+}
+
+.about-image img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Contact section */
+.contact {
+  padding: 4rem 0;
+  background-color: var(--color-bg-light);
+  text-align: center;
+}
+
+.contact-inner {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.contact h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.contact p {
+  font-size: 1rem;
+  margin-bottom: 2rem;
+  color: var(--color-muted);
+}
+
+/* Footer */
+.site-footer {
+  background-color: var(--color-bg);
+  padding: 1.5rem 0;
+  text-align: center;
+  font-size: 0.875rem;
+  color: var(--color-muted);
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .nav-list {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    background-color: var(--color-bg-light);
+    flex-direction: column;
+    width: 200px;
+    border-radius: var(--border-radius);
+    padding: 1rem;
+    gap: 1rem;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-10px);
+    transition: opacity var(--transition-speed), transform var(--transition-speed), visibility var(--transition-speed);
+  }
+
+  .nav-list.open {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+  }
+
+  .nav-toggle {
+    display: flex;
+  }
+
+  .nav-list a {
+    display: block;
+    padding: 0.5rem 0;
+  }
+
+  .about-inner {
+    flex-direction: column;
+  }
+
+  .hero h1 {
+    font-size: 2rem;
+  }
+
+  .hero p {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero h1 {
+    font-size: 1.75rem;
+  }
+
+  .hero p {
+    font-size: 0.9rem;
+  }
+}

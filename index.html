@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Zhara Cano – Graphic Designer</title>
+    <!--
+      The styles for this site live in css/styles.css. They implement
+      a clean, minimal aesthetic that highlights the portfolio work.
+      All colors and spacing are defined in CSS variables at the top of
+      the stylesheet for easy theming.
+    -->
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <header class="site-header" id="home">
+      <div class="container header-inner">
+        <!-- Logo on the left links back to the top of the page -->
+        <a href="#home" class="logo">
+          <img src="images/logo.png" alt="Zhara Cano logo" />
+        </a>
+        <!-- Navigation links. The nav collapses into a hamburger on small screens -->
+        <nav class="site-nav" aria-label="Primary navigation">
+          <ul id="navList" class="nav-list">
+            <li><a href="#portfolio">Portfolio</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+          <button id="navToggle" class="nav-toggle" aria-controls="navList" aria-expanded="false" aria-label="Toggle navigation">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+      <!-- Hero uses a subtle geometric background image layered under the content -->
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="container hero-content">
+        <h1>Design that tells your story</h1>
+        <p>
+          I craft memorable brand identities, distinctive logos, intuitive websites
+          and eye‑catching social media posts that elevate your business.
+        </p>
+        <a href="#portfolio" class="btn-cta">View my work</a>
+      </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio">
+      <div class="container">
+        <h2>Portfolio</h2>
+        <!-- Four service cards to highlight different offerings -->
+        <div class="portfolio-grid">
+          <!-- Branding card -->
+          <article class="portfolio-item">
+            <div class="icon-wrapper">
+              <!-- Palette icon from Font Awesome (inline SVG) -->
+              <!-- Colour of the icon is controlled via CSS for consistency -->
+              <svg class="icon" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg"><path d="M512 256c0 .9 0 1.8 0 2.7c-.4 36.5-33.6 61.3-70.1 61.3L344 320c-26.5 0-48 21.5-48 48c0 3.4 .4 6.7 1 9.9c2.1 10.2 6.5 20 10.8 29.9c6.1 13.8 12.1 27.5 12.1 42c0 31.8-21.6 60.7-53.4 62c-3.5 .1-7 .2-10.6 .2C114.6 512 0 397.4 0 256S114.6 0 256 0S512 114.6 512 256zM128 288a32 32 0 1 0 -64 0 32 32 0 1 0 64 0zm0-96a32 32 0 1 0 0-64 32 32 0 1 0 0 64zM288 96a32 32 0 1 0 -64 0 32 32 0 1 0 64 0zm96 96a32 32 0 1 0 0-64 32 32 0 1 0 0 64z"/></svg>
+            </div>
+            <h3>Brand Identity</h3>
+            <p>
+              Cohesive branding that reflects your vision across every touchpoint.
+            </p>
+          </article>
+          <!-- Logo development card -->
+          <article class="portfolio-item">
+            <div class="icon-wrapper">
+              <!-- Pen fancy icon -->
+              <svg class="icon" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg"><path d="M286.3 12.3L193.5 105.1L210 121.6L280.9 50.8L461.2 231c22.1 22.1 22.1 57.9 0 79.9L353.9 418.1c-22.1 22.1-57.9 22.1-79.9 0L121.7 265.9L38.8 348.7c-7.5 7.5-11.8 17.7-11.8 28.4V473c0 21.3 17.3 38.6 38.6 38.6c10.7 0 20.9-4.3 28.4-11.8l82.8-82.8L246.1 390.3L298 442.1c36.8 36.8 96.5 36.8 133.3 0L495.7 377.7c36.8-36.8 36.8-96.5 0-133.3L286.3 12.3zM95.9 399.4L112.5 416L60.6 467.9c-2.5 2.5-6.4 2.5-8.8 0c-1.2-1.2-1.8-2.7-1.8-4.4c0-1.6 .7-3.1 1.8-4.4L95.9 399.4z"/></svg>
+            </div>
+            <h3>Logo Development</h3>
+            <p>
+              Custom logos that capture the essence of your brand in a single mark.
+            </p>
+          </article>
+          <!-- Web design card -->
+          <article class="portfolio-item">
+            <div class="icon-wrapper">
+              <!-- Laptop code icon -->
+              <svg class="icon" viewBox="0 0 640 512" xmlns="http://www.w3.org/2000/svg"><path d="M128 96H512c17.7 0 32 14.3 32 32V352H96V128c0-17.7 14.3-32 32-32zM96 384H544c0 35.3-28.7 64-64 64H160c-35.3 0-64-28.7-64-64z"/></svg>
+            </div>
+            <h3>Web Design</h3>
+            <p>
+              Responsive websites built with user experience and aesthetics in mind.
+            </p>
+          </article>
+          <!-- Social media design card -->
+          <article class="portfolio-item">
+            <div class="icon-wrapper">
+              <!-- Thumbs up icon -->
+              <svg class="icon" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg"><path d="M104 224H32C14.3 224 0 238.3 0 256V480C0 497.7 14.3 512 32 512H104V224zM466.5 224H336V104C336 90.8 325.3 80 312 80H224C213.7 80 204.2 84.1 197.5 91.7L74.3 224.6C69.1 230.2 64 240.7 64 248V480C64 486.6 67.5 490.9 73.5 494.2C79.7 497.6 86.8 498.3 93.1 496.2L288 432.6V480C288 493.3 298.7 504 312 504H400C407.9 504 414.9 500.8 419.9 495.4L480.4 431.8C504.3 407.5 512 371.6 512 339.1V288C512 252.7 485.3 224 451.5 224C458.3 224 466.2 224 466.5 224z"/></svg>
+            </div>
+            <h3>Social Media</h3>
+            <p>
+              Thumb‑stopping visuals and templates tailored for your social platforms.
+            </p>
+          </article>
+
+          <!-- Minds At Peace Counseling website card -->
+          <article class="portfolio-item">
+            <div class="icon-wrapper">
+              <!-- Hand holding heart icon to represent counseling and care -->
+              <svg class="icon" viewBox="0 0 576 512" xmlns="http://www.w3.org/2000/svg"><path d="M163.9 136.9c-29.4-29.8-29.4-78.2 0-108s77-29.8 106.4 0l17.7 18 17.7-18c29.4-29.8 77-29.8 106.4 0s29.4 78.2 0 108L310.5 240.1c-6.2 6.3-14.3 9.4-22.5 9.4s-16.3-3.1-22.5-9.4L163.9 136.9zM568.2 336.3c13.1 17.8 9.3 42.8-8.5 55.9L433.1 485.5c-23.4 17.2-51.6 26.5-80.7 26.5L192 512 32 512c-17.7 0-32-14.3-32-32l0-64c0-17.7 14.3-32 32-32l36.8 0 44.9-36c22.7-18.2 50.9-28 80-28l78.3 0 16 0 64 0c17.7 0 32 14.3 32 32s-14.3 32-32 32l-64 0-16 0c-8.8 0-16 7.2-16 16s7.2 16 16 16l120.6 0 119.7-88.2c17.8-13.1 42.8-9.3 55.9 8.5zM193.6 384c0 0 0 0 0 0l-.9 0c.3 0 .6 0 .9 0z"/></svg>
+            </div>
+            <h3>Minds At Peace Counseling</h3>
+            <p>
+              A calming and professional website design for a counseling practice,
+              built to inspire trust and peace.
+            </p>
+            <a href="https://www.mindsatpeacecounseling.com/" target="_blank" class="portfolio-link">Visit site</a>
+          </article>
+
+          <!-- Raining Berries website card -->
+          <article class="portfolio-item">
+            <div class="icon-wrapper">
+              <!-- Mug saucer icon representing coffee and beverages -->
+              <svg class="icon" viewBox="0 0 640 512" xmlns="http://www.w3.org/2000/svg"><path d="M96 64c0-17.7 14.3-32 32-32l320 0 64 0c70.7 0 128 57.3 128 128s-57.3 128-128 128l-32 0c0 53-43 96-96 96l-192 0c-53 0-96-43-96-96L96 64zM480 224l32 0c35.3 0 64-28.7 64-64s-28.7-64-64-64l-32 0 0 128zM32 416l512 0c17.7 0 32 14.3 32 32s-14.3 32-32 32L32 480c-17.7 0-32-14.3-32-32s14.3-32 32-32z"/></svg>
+            </div>
+            <h3>Raining Berries</h3>
+            <p>
+              A vibrant, modern website for a juice and coffee brand that
+              reflects their playful energy and delicious offerings.
+            </p>
+            <a href="https://www.rainingberries.com/" target="_blank" class="portfolio-link">Visit site</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+      <div class="container about-inner">
+        <div class="about-text">
+          <h2>About My Work</h2>
+          <p>
+            My design philosophy is rooted in minimalism with a dash of boldness.
+            I believe effective design should be both functional and visually
+            engaging. Whether you need a full brand overhaul or a bespoke logo,
+            I'll collaborate with you to create visuals that resonate with your
+            audience and stand the test of time.
+          </p>
+          <p>
+            I pay close attention to the details—from colour palettes and
+            typography to how your brand scales across digital platforms. Each
+            project is treated as a unique opportunity to tell a story and evoke
+            emotion.
+          </p>
+        </div>
+        <div class="about-image" aria-hidden="true">
+          <!-- Decorative image illustrating design concepts -->
+          <img src="images/portfolio_bg.png" alt="Abstract design illustration" />
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+      <div class="container contact-inner">
+        <h2>Get in Touch</h2>
+        <p>
+          Ready to start your next project? I'd love to hear about it.
+          Feel free to send me an email and let's bring your ideas to life.
+        </p>
+        <a href="mailto:hello@zharacano.design" class="btn-secondary">hello@zharacano.design</a>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>&copy; <span id="year"></span> Zhara Cano. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <!-- Script to toggle the mobile navigation and update the year -->
+    <script src="js/script.js"></script>
+  </body>
+</html>
